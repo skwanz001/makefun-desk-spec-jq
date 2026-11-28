@@ -1,0 +1,3 @@
+nah semuanya kerjain pake skill yg ada, ingat jangan terburu2 pastiin sesuai dengan kriteria setiap bounty dan pastikan kita menang!!! oke?
+
+Bounty: desk-spec-jq-20261127 — "jq in JavaScript desk round: Saturday 28 November 2026" (make.fun). Entry ini (DESK.json) ikut round spec-jq; kerjaannya dikirim lewat campaign desk, bukan lewat entry ini.
